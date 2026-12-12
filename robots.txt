@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://rusiuus.github.io/pre-entrega/sitemap.xml
