@@ -20,6 +20,7 @@ Link del sitio en GitHub Pages: https://rusiuus.github.io/pre-entrega/
 - CSS (Flexbox, Grid y Media Queries)
 - Bootstrap 5 y Bootstrap Icons
 - SCSS (variables, mixins, extend y nesting)
+- Animaciones con CSS y la librería AOS
 
 ## Cómo compilar el SCSS
 
