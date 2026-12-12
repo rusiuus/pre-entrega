@@ -1,0 +1,17 @@
+@use "../utilities/variables" as *;
+
+/* ACCORDION (Bootstrap) */
+
+.accordion-button {
+    font-family: inherit;
+    font-size: 1.1rem;
+}
+
+.accordion-button:not(.collapsed) {
+    background-color: $amarillo;
+    color: $negro;
+}
+
+.accordion-button:focus {
+    box-shadow: 0 0 0 3px rgba(254, 197, 6, 0.5);
+}

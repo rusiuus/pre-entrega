@@ -1,0 +1,61 @@
+@use "../utilities/variables" as *;
+@use "../utilities/mixins" as *;
+
+/* CONTACTO */
+
+.fila-contacto {
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-areas:
+        "formulario"
+        "datos";
+    gap: 40px;
+
+    @include escritorio {
+        grid-template-columns: 1fr 1fr;
+        grid-template-areas: "formulario datos";
+        gap: 60px;
+    }
+}
+
+.tarjeta-formulario {
+    grid-area: formulario;
+    background-color: $gris-claro;
+    border-radius: 24px;
+    padding: 30px;
+    @include flex-columna(20px);
+}
+
+.datos-contacto {
+    grid-area: datos;
+    @include flex-columna(20px);
+
+    .redes-sociales a {
+        background-color: $negro;
+        color: $blanco;
+    }
+}
+
+.lista-datos {
+    list-style: none;
+    padding-bottom: 30px;
+    border-bottom: 1px solid $gris-borde;
+    @include flex-columna(14px);
+
+    li {
+        display: flex;
+        align-items: center;
+        gap: 14px;
+    }
+
+    i {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 46px;
+        height: 46px;
+        background-color: $amarillo;
+        border-radius: 8px;
+        font-size: 1.2rem;
+    }
+}

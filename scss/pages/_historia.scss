@@ -1,0 +1,80 @@
+@use "../utilities/variables" as *;
+@use "../utilities/mixins" as *;
+
+/* NUESTRA HISTORIA */
+
+.banner-historia {
+    @include fondo-con-imagen("../assets/camioncordillera.jpg", 0.45);
+    align-items: center;
+    text-align: center;
+
+    .banner-titulo {
+        max-width: 750px;
+    }
+}
+
+.historia {
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-areas:
+        "imagen"
+        "texto";
+    gap: 30px;
+    align-items: center;
+
+    @include escritorio {
+        grid-template-columns: 1fr 1fr;
+        grid-template-areas: "imagen texto";
+        gap: 60px;
+    }
+
+    .contenedor-foto {
+        grid-area: imagen;
+    }
+
+    img {
+        width: 100%;
+        border-radius: 16px;
+    }
+}
+
+.historia-texto {
+    grid-area: texto;
+    @include flex-columna(16px);
+}
+
+.dato-anios {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: $negro;
+
+    strong {
+        font-size: 3rem;
+    }
+}
+
+/* MISIÓN Y VISIÓN */
+
+.mision-vision {
+    background-color: $amarillo;
+
+    .titulo-seccion {
+        margin-bottom: 40px;
+    }
+
+    .tarjeta-logistica {
+        border: 0;
+    }
+
+    h3 {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+    }
+
+    h3 i {
+        color: $amarillo;
+        font-size: 2.5rem;
+    }
+}

@@ -1,0 +1,14 @@
+@use "../utilities/variables" as *;
+@use "../utilities/mixins" as *;
+
+/* BOTONES */
+
+.banner-boton,
+.boton-amarillo,
+.boton-enviar {
+    @extend %boton;
+}
+
+.boton-enviar {
+    align-self: flex-start;
+}

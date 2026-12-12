@@ -1,0 +1,38 @@
+@use "../utilities/variables" as *;
+
+/* CAROUSEL DE LA FLOTA (Bootstrap) */
+
+.carousel-flota {
+    max-width: 600px;
+    margin: 0 auto;
+    padding-bottom: 40px;
+
+    .tarjeta-vehiculo {
+        margin: 0 60px;
+        border: 3px solid $amarillo;
+
+        img {
+            height: 220px;
+        }
+    }
+
+    .carousel-control-prev-icon,
+    .carousel-control-next-icon {
+        width: 44px;
+        height: 44px;
+        background-color: $negro;
+        background-size: 50%;
+        border-radius: 50%;
+    }
+
+    .carousel-indicators {
+        margin-bottom: 0;
+
+        button {
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+            background-color: $amarillo;
+        }
+    }
+}

@@ -1,0 +1,50 @@
+@use "../utilities/variables" as *;
+@use "../utilities/mixins" as *;
+
+/* COBERTURA */
+
+.banner-cobertura {
+    @include fondo-con-imagen("../assets/camionpaisaje.jpg", 0.55);
+    min-height: 50vh;
+    align-items: center;
+    text-align: center;
+}
+
+.destinos {
+    margin-top: 30px;
+}
+
+.lista-rutas {
+    @include flex-columna(24px);
+}
+
+.ruta {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 20px;
+    border: 1px solid $gris-borde;
+    border-left: 6px solid $amarillo;
+    border-radius: 8px;
+
+    @include escritorio {
+        flex-direction: row;
+        align-items: center;
+    }
+}
+
+.ruta-texto {
+    flex: 1;
+    @include flex-columna(8px);
+}
+
+.ruta-mapa {
+    width: 100%;
+    height: 280px;
+    border: 0;
+    border-radius: 8px;
+
+    @include escritorio {
+        flex: 2;
+    }
+}

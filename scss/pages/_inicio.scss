@@ -1,0 +1,136 @@
+@use "../utilities/variables" as *;
+@use "../utilities/mixins" as *;
+
+/* BANNER PRINCIPAL */
+
+.banner-principal {
+    min-height: 85vh;
+    @include fondo-con-imagen("../assets/camionruta.jpg", 0.45);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 20px;
+    padding: 60px 20px;
+
+    @include escritorio {
+        padding: 60px 120px;
+    }
+}
+
+.banner-titulo {
+    font-size: 2.6rem;
+    font-weight: 500;
+    line-height: 1.15;
+    color: $blanco;
+    max-width: 600px;
+
+    @include escritorio {
+        font-size: 4rem;
+    }
+}
+
+.banner-texto {
+    font-size: 1.15rem;
+    color: $gris-claro;
+    max-width: 560px;
+}
+
+/* FRANJA DE VALORES */
+
+.franja-valores {
+    background-color: $amarillo;
+    padding: 30px 20px;
+}
+
+.lista-valores {
+    list-style: none;
+    max-width: 1100px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+
+    @include tablet {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    li {
+        display: flex;
+        align-items: center;
+        gap: 14px;
+    }
+
+    i {
+        font-size: 2.5rem;
+    }
+
+    p {
+        color: $negro;
+    }
+
+    strong {
+        display: block;
+    }
+}
+
+/* ÁREAS DE SERVICIO */
+
+.areas-servicio {
+    @include fondo-con-imagen("../assets/carreteradesierto.jpg", 0.35);
+
+    .titulo-seccion,
+    .texto-seccion {
+        color: $blanco;
+    }
+}
+
+.grilla-servicios {
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-areas:
+        "carga"
+        "mudanzas"
+        "embalaje";
+    gap: 24px;
+
+    @include escritorio {
+        grid-template-columns: repeat(3, 1fr);
+        grid-template-areas: "carga mudanzas embalaje";
+        gap: 40px;
+    }
+
+    .boton-amarillo {
+        align-self: flex-start;
+        margin-top: auto;
+    }
+}
+
+.servicio-carga {
+    grid-area: carga;
+}
+
+.servicio-mudanzas {
+    grid-area: mudanzas;
+}
+
+.servicio-embalaje {
+    grid-area: embalaje;
+}
+
+/* NUESTRA FLOTA (inicio) */
+
+.tarjeta-vehiculo {
+    border: 1px solid $gris-borde;
+    border-radius: 24px;
+    padding: 20px;
+    background-color: $blanco;
+    @include flex-columna(10px);
+    align-items: center;
+
+    img {
+        width: 100%;
+        height: 150px;
+        object-fit: contain;
+    }
+}

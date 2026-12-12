@@ -1,0 +1,31 @@
+@use "../utilities/variables" as *;
+@use "../utilities/mixins" as *;
+
+/* FORMULARIO */
+
+.formulario-contacto {
+    @include flex-columna(16px);
+}
+
+.campo-formulario {
+    @include flex-columna(6px);
+
+    label {
+        font-weight: 500;
+    }
+
+    input,
+    textarea {
+        font-family: inherit;
+        font-size: 1rem;
+        padding: 12px;
+        background-color: $blanco;
+        border: 1px solid $gris-borde;
+        border-radius: 8px;
+    }
+
+    textarea {
+        min-height: 140px;
+        resize: vertical;
+    }
+}

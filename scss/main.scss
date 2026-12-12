@@ -1,0 +1,19 @@
+// Archivo principal: solo importa los parciales
+
+@use "base/base";
+
+@use "layout/header";
+@use "layout/footer";
+
+@use "components/botones";
+@use "components/tarjetas";
+@use "components/formulario";
+@use "components/carousel";
+@use "components/accordion";
+@use "components/efectos";
+
+@use "pages/inicio";
+@use "pages/historia";
+@use "pages/flota";
+@use "pages/cobertura";
+@use "pages/contacto";

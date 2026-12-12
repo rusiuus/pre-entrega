@@ -1,0 +1,42 @@
+@use "../utilities/variables" as *;
+@use "../utilities/mixins" as *;
+
+/* ENCABEZADO Y NAV */
+
+.encabezado-principal {
+    background-color: $negro;
+    padding: 14px 0;
+}
+
+.titulo-sitio img {
+    height: 50px;
+    width: auto;
+}
+
+.menu-navegacion {
+    .navbar-toggler {
+        border-color: $amarillo;
+    }
+
+    .nav-link {
+        color: $blanco;
+        padding: 8px 14px;
+    }
+
+    .enlace-activo {
+        color: $amarillo;
+    }
+
+    .boton-contacto {
+        background-color: $amarillo;
+        color: $negro;
+        border-radius: 50px;
+        padding: 8px 28px;
+        margin-top: 8px;
+
+        @include escritorio {
+            margin-top: 0;
+            margin-left: 10px;
+        }
+    }
+}

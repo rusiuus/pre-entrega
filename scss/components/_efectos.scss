@@ -1,0 +1,85 @@
+@use "../utilities/variables" as *;
+
+/* EFECTOS: HOVER, FOCUS Y ACTIVE */
+
+.banner-boton,
+.boton-amarillo,
+.boton-enviar,
+.boton-contacto {
+    transition: background-color 0.3s, transform 0.3s;
+
+    &:hover {
+        background-color: $amarillo-claro;
+        color: $negro;
+        transform: translateY(-3px);
+    }
+
+    &:focus {
+        outline: 3px solid $gris-texto;
+        outline-offset: 3px;
+    }
+
+    &:active {
+        transform: scale(0.95);
+    }
+}
+
+.menu-navegacion .nav-link {
+    transition: color 0.3s;
+
+    &:hover,
+    &:focus {
+        color: $amarillo;
+    }
+}
+
+// El botón de contacto mantiene el texto negro
+.menu-navegacion .boton-contacto:hover {
+    color: $negro;
+}
+
+.tarjeta-logistica {
+    transition: transform 0.3s, box-shadow 0.3s;
+
+    &:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+    }
+}
+
+.foto-galeria img {
+    transition: transform 0.4s;
+
+    &:hover {
+        transform: scale(1.05);
+    }
+}
+
+.pie-pagina a {
+    transition: color 0.3s;
+
+    &:hover {
+        color: $amarillo;
+    }
+}
+
+.redes-sociales a {
+    transition: background-color 0.3s, transform 0.3s;
+
+    &:hover {
+        background-color: $amarillo;
+        color: $negro;
+        transform: scale(1.1);
+    }
+}
+
+.campo-formulario input,
+.campo-formulario textarea {
+    transition: border-color 0.3s;
+
+    &:focus {
+        outline: none;
+        border-color: $amarillo;
+        box-shadow: 0 0 0 3px rgba(254, 197, 6, 0.4);
+    }
+}

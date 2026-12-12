@@ -1,0 +1,37 @@
+@use "../utilities/variables" as *;
+@use "../utilities/mixins" as *;
+
+/* NUESTRA FLOTA (galería) */
+
+.fondo-oscuro {
+    background-color: $negro;
+
+    .titulo-seccion {
+        color: $blanco;
+    }
+
+    .texto-seccion {
+        color: #CCCCCC;
+    }
+}
+
+.foto-galeria {
+    border-radius: 16px;
+    overflow: hidden;
+
+    img {
+        width: 100%;
+        height: 260px;
+        object-fit: cover;
+    }
+}
+
+.seccion-info {
+    padding-top: 0;
+    @include flex-columna(30px);
+}
+
+.llamado {
+    align-items: center;
+    text-align: center;
+}

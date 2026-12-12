@@ -1,0 +1,26 @@
+@use "../utilities/variables" as *;
+@use "../utilities/mixins" as *;
+
+/* TARJETAS */
+
+.tarjeta-logistica {
+    @extend %tarjeta;
+    @include flex-columna(16px);
+
+    i {
+        font-size: 3rem;
+        line-height: 1;
+    }
+}
+
+/* FOTOS */
+
+.contenedor-foto {
+    @include flex-columna(10px);
+}
+
+.pie-foto {
+    font-size: 0.95rem;
+    color: $gris-texto;
+    text-align: center;
+}

@@ -1,0 +1,117 @@
+@use "../utilities/variables" as *;
+@use "../utilities/mixins" as *;
+
+/* FOOTER */
+
+.pie-pagina {
+    background-color: $negro;
+    padding: 50px 20px 20px;
+
+    h3 {
+        color: $amarillo;
+        font-size: 1.2rem;
+        margin-bottom: 14px;
+    }
+
+    p {
+        color: #CCCCCC;
+        font-size: 0.95rem;
+    }
+
+    a {
+        color: $blanco;
+        text-decoration: none;
+        font-size: 0.95rem;
+    }
+}
+
+.pie-columnas {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-areas:
+        "marca"
+        "enlaces"
+        "datos";
+    gap: 30px;
+
+    @include tablet {
+        grid-template-columns: 1fr 1fr;
+        grid-template-areas:
+            "marca marca"
+            "enlaces datos";
+    }
+
+    @include escritorio {
+        grid-template-columns: 2fr 1fr 1.5fr;
+        grid-template-areas: "marca enlaces datos";
+    }
+}
+
+.pie-marca {
+    grid-area: marca;
+    @include flex-columna(16px);
+    align-items: flex-start;
+
+    img {
+        height: 70px;
+        width: auto;
+    }
+}
+
+.pie-enlaces {
+    grid-area: enlaces;
+}
+
+.pie-datos {
+    grid-area: datos;
+}
+
+.pie-enlaces ul,
+.pie-datos ul {
+    list-style: none;
+    @include flex-columna(10px);
+}
+
+.pie-datos li {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: $blanco;
+    font-size: 0.95rem;
+
+    i {
+        color: $amarillo;
+    }
+}
+
+.redes-sociales {
+    list-style: none;
+    display: flex;
+    gap: 12px;
+
+    a {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 42px;
+        height: 42px;
+        border-radius: 50%;
+        background-color: $blanco;
+        color: $negro;
+        font-size: 1.2rem;
+    }
+}
+
+.pie-pagina .redes-sociales a {
+    color: $negro;
+}
+
+.derechos {
+    max-width: 1100px;
+    margin: 40px auto 0;
+    padding-top: 20px;
+    border-top: 1px solid $gris-texto;
+    text-align: center;
+}

@@ -1,0 +1,52 @@
+/* MIXINS */
+@use "variables" as *;
+
+// Media queries
+@mixin tablet {
+    @media (min-width: $tablet) {
+        @content;
+    }
+}
+
+@mixin escritorio {
+    @media (min-width: $escritorio) {
+        @content;
+    }
+}
+
+// Flex en columna con espacio entre elementos
+@mixin flex-columna($espacio) {
+    display: flex;
+    flex-direction: column;
+    gap: $espacio;
+}
+
+// Imagen de fondo con capa oscura encima
+@mixin fondo-con-imagen($imagen, $oscuridad: 0.5) {
+    background-image: linear-gradient(rgba(0, 0, 0, $oscuridad), rgba(0, 0, 0, $oscuridad)), url($imagen);
+    background-size: cover;
+    background-position: center;
+}
+
+// Estilo base de las tarjetas (se usa con @extend)
+%tarjeta {
+    background-color: $blanco;
+    border: 1px solid $gris-borde;
+    border-radius: 24px;
+    padding: 28px;
+}
+
+// Estilo base de los botones amarillos (se usa con @extend)
+%boton {
+    display: inline-block;
+    padding: 12px 32px;
+    background-color: $amarillo;
+    color: $negro;
+    border: 0;
+    border-radius: 50px;
+    font-family: inherit;
+    font-size: 1.05rem;
+    font-weight: 500;
+    text-decoration: none;
+    cursor: pointer;
+}
