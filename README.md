@@ -21,6 +21,7 @@ Link del sitio en GitHub Pages: https://rusiuus.github.io/pre-entrega/
 - Bootstrap 5 y Bootstrap Icons
 - SCSS (variables, mixins, extend y nesting)
 - Animaciones con CSS y la librería AOS
+- SEO: meta description, keywords, alt en imágenes, robots.txt y sitemap.xml
 
 ## Cómo compilar el SCSS
 
