@@ -6,6 +6,21 @@
     box-sizing: border-box;
 }
 
+/* Quito los márgenes que agrega Bootstrap */
+
+h1,
+h2,
+h3,
+p,
+ul,
+figure {
+    margin: 0;
+}
+
+ul {
+    padding: 0;
+}
+
 body {
     font-family: 'Google Sans', sans-serif;
     background-color: #FFFFFF;
@@ -78,11 +93,7 @@ p {
 
 .encabezado-principal {
     background-color: #000000;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 16px;
-    padding: 20px;
+    padding: 14px 0;
 }
 
 .titulo-sitio img {
@@ -90,20 +101,13 @@ p {
     width: auto;
 }
 
-.menu-navegacion ul {
-    list-style: none;
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    align-items: center;
-    gap: 10px;
+.menu-navegacion .navbar-toggler {
+    border-color: #FEC506;
 }
 
-.menu-navegacion a {
-    display: block;
-    padding: 8px 14px;
+.menu-navegacion .nav-link {
     color: #FFFFFF;
-    text-decoration: none;
+    padding: 8px 14px;
 }
 
 .menu-navegacion .enlace-activo {
@@ -115,6 +119,7 @@ p {
     color: #000000;
     border-radius: 50px;
     padding: 8px 28px;
+    margin-top: 8px;
 }
 
 /* FOOTER */
@@ -307,6 +312,151 @@ p {
     resize: vertical;
 }
 
+/* CAROUSEL DE LA FLOTA (Bootstrap) */
+
+.carousel-flota {
+    max-width: 600px;
+    margin: 0 auto;
+    padding-bottom: 40px;
+}
+
+.carousel-flota .tarjeta-vehiculo {
+    margin: 0 60px;
+    border: 3px solid #FEC506;
+}
+
+.carousel-flota .tarjeta-vehiculo img {
+    height: 220px;
+}
+
+.carousel-flota .carousel-control-prev-icon,
+.carousel-flota .carousel-control-next-icon {
+    width: 44px;
+    height: 44px;
+    background-color: #000000;
+    background-size: 50%;
+    border-radius: 50%;
+}
+
+.carousel-flota .carousel-indicators {
+    margin-bottom: 0;
+}
+
+.carousel-flota .carousel-indicators button {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background-color: #FEC506;
+}
+
+/* ACCORDION (Bootstrap) */
+
+.accordion-button {
+    font-family: inherit;
+    font-size: 1.1rem;
+}
+
+.accordion-button:not(.collapsed) {
+    background-color: #FEC506;
+    color: #000000;
+}
+
+.accordion-button:focus {
+    box-shadow: 0 0 0 3px rgba(254, 197, 6, 0.5);
+}
+
+/* EFECTOS: HOVER, FOCUS Y ACTIVE */
+
+.banner-boton,
+.boton-amarillo,
+.boton-enviar,
+.boton-contacto {
+    transition: background-color 0.3s, transform 0.3s;
+}
+
+.banner-boton:hover,
+.boton-amarillo:hover,
+.boton-enviar:hover,
+.boton-contacto:hover {
+    background-color: #FFD84D;
+    color: #000000;
+    transform: translateY(-3px);
+}
+
+.banner-boton:focus,
+.boton-amarillo:focus,
+.boton-enviar:focus,
+.boton-contacto:focus {
+    outline: 3px solid #333333;
+    outline-offset: 3px;
+}
+
+.banner-boton:active,
+.boton-amarillo:active,
+.boton-enviar:active,
+.boton-contacto:active {
+    transform: scale(0.95);
+}
+
+.menu-navegacion .nav-link {
+    transition: color 0.3s;
+}
+
+.menu-navegacion .nav-link:hover, .menu-navegacion .nav-link:focus {
+    color: #FEC506;
+}
+
+.menu-navegacion .boton-contacto:hover {
+    color: #000000;
+}
+
+.tarjeta-logistica {
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.tarjeta-logistica:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+.foto-galeria img {
+    transition: transform 0.4s;
+}
+
+.foto-galeria img:hover {
+    transform: scale(1.05);
+}
+
+.pie-pagina a {
+    transition: color 0.3s;
+}
+
+.pie-pagina a:hover {
+    color: #FEC506;
+}
+
+.redes-sociales a {
+    transition: background-color 0.3s, transform 0.3s;
+}
+
+.redes-sociales a:hover {
+    background-color: #FEC506;
+    color: #000000;
+    transform: scale(1.1);
+}
+
+.campo-formulario input,
+.campo-formulario textarea {
+    transition: border-color 0.3s;
+}
+
+.campo-formulario input:focus,
+.campo-formulario textarea:focus {
+    outline: none;
+    border-color: #FEC506;
+    box-shadow: 0 0 0 3px rgba(254, 197, 6, 0.4);
+}
+
 /* BANNER PRINCIPAL */
 
 .banner-principal {
@@ -408,12 +558,6 @@ p {
 }
 
 /* NUESTRA FLOTA (inicio) */
-
-.grilla-flota {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-    gap: 20px;
-}
 
 .tarjeta-vehiculo {
     border: 1px solid #E0E0E0;
@@ -520,12 +664,6 @@ p {
     color: #CCCCCC;
 }
 
-.galeria {
-    display: grid;
-    grid-template-columns: 1fr;
-    gap: 20px;
-}
-
 .foto-galeria {
     border-radius: 16px;
     overflow: hidden;
@@ -535,23 +673,6 @@ p {
     width: 100%;
     height: 260px;
     object-fit: cover;
-}
-
-.lista-beneficios {
-    list-style: none;
-    display: grid;
-    grid-template-columns: 1fr;
-    gap: 20px;
-}
-
-.lista-beneficios li {
-    display: flex;
-    flex-direction: column;
-    gap: 6px;
-    padding: 20px;
-    background-color: #FFF6D1;
-    border-top: 4px solid #FEC506;
-    border-radius: 8px;
 }
 
 .seccion-info {
@@ -679,10 +800,6 @@ p {
     .lista-valores {
         grid-template-columns: repeat(3, 1fr);
     }
-
-    .galeria {
-        grid-template-columns: 1fr 1fr;
-    }
 }
 
 @media (min-width: 1024px) {
@@ -694,10 +811,9 @@ p {
         grid-template-columns: 1fr 1fr;
     }
 
-    .encabezado-principal {
-        flex-direction: row;
-        justify-content: space-between;
-        padding: 20px 60px;
+    .menu-navegacion .boton-contacto {
+        margin-top: 0;
+        margin-left: 10px;
     }
 
     .pie-columnas {
@@ -723,14 +839,6 @@ p {
         grid-template-columns: 1fr 1fr;
         grid-template-areas: "imagen texto";
         gap: 60px;
-    }
-
-    .galeria {
-        grid-template-columns: repeat(3, 1fr);
-    }
-
-    .lista-beneficios {
-        grid-template-columns: repeat(3, 1fr);
     }
 
     .ruta {

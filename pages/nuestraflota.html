@@ -7,20 +7,28 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
     <link rel="stylesheet" href="../css/styles.css">
 </head>
 <body>
     <header class="encabezado-principal">
-        <h1 class="titulo-sitio"><a href="../index.html"><img src="../assets/logo-blanco.svg" alt="Transportes Santa Margarita"></a></h1>
-        <nav class="menu-navegacion">
-            <ul>
-                <li><a href="../index.html">Inicio</a></li>
-                <li><a href="cobertura.html">Cobertura y Rutas</a></li>
-                <li><a href="nuestrahistoria.html">Nuestra Historia</a></li>
-                <li><a href="nuestraflota.html" class="enlace-activo">Nuestra Flota</a></li>
-                <li><a href="contacto.html" class="boton-contacto">Contacto</a></li>
-            </ul>
+        <nav class="navbar navbar-expand-lg navbar-dark menu-navegacion">
+            <div class="container">
+                <h1 class="titulo-sitio"><a class="navbar-brand" href="../index.html"><img src="../assets/logo-blanco.svg" alt="Transportes Santa Margarita"></a></h1>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Abrir menú">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="menu">
+                    <ul class="navbar-nav ms-auto align-items-lg-center">
+                        <li class="nav-item"><a class="nav-link" href="../index.html">Inicio</a></li>
+                        <li class="nav-item"><a class="nav-link" href="cobertura.html">Cobertura y Rutas</a></li>
+                        <li class="nav-item"><a class="nav-link" href="nuestrahistoria.html">Nuestra Historia</a></li>
+                        <li class="nav-item"><a class="nav-link enlace-activo" href="nuestraflota.html">Nuestra Flota</a></li>
+                        <li class="nav-item"><a class="nav-link boton-contacto" href="contacto.html">Contacto</a></li>
+                    </ul>
+                </div>
+            </div>
         </nav>
     </header>
 
@@ -29,63 +37,120 @@
             <h2 class="titulo-seccion">Nuestra Flota</h2>
             <p class="texto-seccion">Camiones, tractocamiones y semirremolques preparados para que tu carga llegue segura a su destino.</p>
 
-            <div class="galeria">
-                    <figure class="foto-galeria">
-                        <img src="../assets/flota1.jpg" alt="Camión recorriendo una carretera recta en medio del desierto">
-                    </figure>
-                    <figure class="foto-galeria">
-                        <img src="../assets/flota2.jpg" alt="Tres semirremolques blancos estacionados en andenes de carga">
-                    </figure>
-                    <figure class="foto-galeria">
-                        <img src="../assets/flota3.jpg" alt="Camión con luces encendidas avanzando por la ruta de noche">
-                    </figure>
-                    <figure class="foto-galeria">
-                        <img src="../assets/flota4.jpg" alt="Camión blanco en una carretera rodeada de montañas nevadas">
-                    </figure>
-                    <figure class="foto-galeria">
-                        <img src="../assets/flota5.jpg" alt="Camión naranjo en movimiento por la carretera">
-                    </figure>
-                    <figure class="foto-galeria">
-                        <img src="../assets/flota6.jpg" alt="Camión avanzando por un camino rural con curvas">
-                    </figure>
-                    <figure class="foto-galeria">
-                        <img src="../assets/flota7.jpg" alt="Camiones de colores estacionados en fila">
-                    </figure>
-                    <figure class="foto-galeria">
-                        <img src="../assets/flota8.jpg" alt="Camión rojo circulando por una carretera de cerros">
-                    </figure>
-                    <figure class="foto-galeria">
-                        <img src="../assets/flota9.jpg" alt="Camión bitren recorriendo una carretera junto a un bosque">
-                    </figure>
-                    <figure class="foto-galeria">
-                        <img src="../assets/flota10.jpg" alt="Camión bitren detenido a un costado de la ruta al amanecer">
-                    </figure>
-                    <figure class="foto-galeria">
-                        <img src="../assets/flota11.jpg" alt="Camión con remolque iluminado durante la noche">
-                    </figure>
-                    <figure class="foto-galeria">
-                        <img src="../assets/flota12.jpg" alt="Camión azul estacionado al atardecer">
-                    </figure>
-                    <figure class="foto-galeria">
-                        <img src="../assets/flota13.jpg" alt="Camión con carga cubierta por una lona">
-                    </figure>
-                    <figure class="foto-galeria">
-                        <img src="../assets/flota14.jpg" alt="Camión blanco y azul en una ruta bajo cielo despejado">
-                    </figure>
-                    <figure class="foto-galeria">
-                        <img src="../assets/flota15.jpg" alt="Camión amarillo en una autopista con cielo nublado">
-                    </figure>
+            <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+                    <div class="col">
+                        <figure class="foto-galeria">
+                            <img src="../assets/flota1.jpg" alt="Camión recorriendo una carretera recta en medio del desierto">
+                        </figure>
+                    </div>
+                    <div class="col">
+                        <figure class="foto-galeria">
+                            <img src="../assets/flota2.jpg" alt="Tres semirremolques blancos estacionados en andenes de carga">
+                        </figure>
+                    </div>
+                    <div class="col">
+                        <figure class="foto-galeria">
+                            <img src="../assets/flota3.jpg" alt="Camión con luces encendidas avanzando por la ruta de noche">
+                        </figure>
+                    </div>
+                    <div class="col">
+                        <figure class="foto-galeria">
+                            <img src="../assets/flota4.jpg" alt="Camión blanco en una carretera rodeada de montañas nevadas">
+                        </figure>
+                    </div>
+                    <div class="col">
+                        <figure class="foto-galeria">
+                            <img src="../assets/flota5.jpg" alt="Camión naranjo en movimiento por la carretera">
+                        </figure>
+                    </div>
+                    <div class="col">
+                        <figure class="foto-galeria">
+                            <img src="../assets/flota6.jpg" alt="Camión avanzando por un camino rural con curvas">
+                        </figure>
+                    </div>
+                    <div class="col">
+                        <figure class="foto-galeria">
+                            <img src="../assets/flota7.jpg" alt="Camiones de colores estacionados en fila">
+                        </figure>
+                    </div>
+                    <div class="col">
+                        <figure class="foto-galeria">
+                            <img src="../assets/flota8.jpg" alt="Camión rojo circulando por una carretera de cerros">
+                        </figure>
+                    </div>
+                    <div class="col">
+                        <figure class="foto-galeria">
+                            <img src="../assets/flota9.jpg" alt="Camión bitren recorriendo una carretera junto a un bosque">
+                        </figure>
+                    </div>
+                    <div class="col">
+                        <figure class="foto-galeria">
+                            <img src="../assets/flota10.jpg" alt="Camión bitren detenido a un costado de la ruta al amanecer">
+                        </figure>
+                    </div>
+                    <div class="col">
+                        <figure class="foto-galeria">
+                            <img src="../assets/flota11.jpg" alt="Camión con remolque iluminado durante la noche">
+                        </figure>
+                    </div>
+                    <div class="col">
+                        <figure class="foto-galeria">
+                            <img src="../assets/flota12.jpg" alt="Camión azul estacionado al atardecer">
+                        </figure>
+                    </div>
+                    <div class="col">
+                        <figure class="foto-galeria">
+                            <img src="../assets/flota13.jpg" alt="Camión con carga cubierta por una lona">
+                        </figure>
+                    </div>
+                    <div class="col">
+                        <figure class="foto-galeria">
+                            <img src="../assets/flota14.jpg" alt="Camión blanco y azul en una ruta bajo cielo despejado">
+                        </figure>
+                    </div>
+                    <div class="col">
+                        <figure class="foto-galeria">
+                            <img src="../assets/flota15.jpg" alt="Camión amarillo en una autopista con cielo nublado">
+                        </figure>
+                    </div>
             </div>
         </section>
 
         <section class="contenedor-principal seccion-info">
             <section class="tarjeta-logistica">
                 <h2>Características de las Unidades</h2>
-                <ul class="lista-beneficios">
-                    <li><strong>Camiones cerrados</strong> Para proteger cargas delicadas de la humedad y el clima.</li>
-                    <li><strong>Camiones planos</strong> Ideales para materiales pesados de construcción o estructuras.</li>
-                    <li><strong>Rastreo satelital</strong> Sistema activo en cada uno de los vehículos en ruta.</li>
-                </ul>
+                <div class="accordion" id="acordeonCaracteristicas">
+                    <div class="accordion-item">
+                        <h3 class="accordion-header">
+                            <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#caracteristica1">Camiones cerrados</button>
+                        </h3>
+                        <div id="caracteristica1" class="accordion-collapse collapse show" data-bs-parent="#acordeonCaracteristicas">
+                            <div class="accordion-body">
+                                <p>Para proteger cargas delicadas de la humedad y el clima.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <h3 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#caracteristica2">Camiones planos</button>
+                        </h3>
+                        <div id="caracteristica2" class="accordion-collapse collapse" data-bs-parent="#acordeonCaracteristicas">
+                            <div class="accordion-body">
+                                <p>Ideales para materiales pesados de construcción o estructuras.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <h3 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#caracteristica3">Rastreo satelital</button>
+                        </h3>
+                        <div id="caracteristica3" class="accordion-collapse collapse" data-bs-parent="#acordeonCaracteristicas">
+                            <div class="accordion-body">
+                                <p>Sistema activo en cada uno de los vehículos en ruta.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
             </section>
 
             <section class="tarjeta-logistica llamado">
@@ -131,5 +196,7 @@
         </div>
         <p class="derechos">&copy; 2026 Transportes Santa Margarita. Todos los derechos reservados.</p>
     </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>
