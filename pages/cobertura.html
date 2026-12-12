@@ -7,36 +7,44 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
     <link rel="stylesheet" href="../css/styles.css">
 </head>
 <body>
     <header class="encabezado-principal">
-        <h1 class="titulo-sitio">Transportes Santa Margarita</h1>
+        <h1 class="titulo-sitio"><a href="../index.html"><img src="../assets/logo-blanco.svg" alt="Transportes Santa Margarita"></a></h1>
         <nav class="menu-navegacion">
             <ul>
                 <li><a href="../index.html">Inicio</a></li>
                 <li><a href="cobertura.html" class="enlace-activo">Cobertura y Rutas</a></li>
                 <li><a href="nuestrahistoria.html">Nuestra Historia</a></li>
                 <li><a href="nuestraflota.html">Nuestra Flota</a></li>
-                <li><a href="contacto.html">Contacto</a></li>
+                <li><a href="contacto.html" class="boton-contacto">Contacto</a></li>
             </ul>
         </nav>
     </header>
 
+    <section class="banner-principal banner-cobertura">
+        <h2 class="banner-titulo">Nuestra Cobertura y Rutas</h2>
+        <p class="banner-texto">Conectamos las principales zonas productivas y comerciales del país a través de rutas eficientes y seguras.</p>
+    </section>
+
     <main class="contenedor-principal">
         <div class="fila-tarjetas">
             <section class="tarjeta-logistica">
-                <h2>Nuestra Cobertura y Rutas</h2>
+                <i class="bi bi-geo-alt"></i>
+                <h2>Desde la Región de O'Higgins</h2>
                 <p>En Transportes Santa Margarita conectamos las principales zonas productivas y comerciales del país a través de rutas eficientes y seguras.</p>
             </section>
 
             <section class="tarjeta-logistica">
+                <i class="bi bi-calendar-check"></i>
                 <h2>Zonas de Despacho</h2>
                 <p>Contamos con itinerarios semanales fijos y viajes especiales según la urgencia que requiera la logística de su negocio.</p>
             </section>
         </div>
 
-        <section class="tarjeta-logistica">
+        <section class="tarjeta-logistica destinos">
             <h2>Principales Destinos</h2>
             <div class="lista-rutas">
                 <article class="ruta">
@@ -44,7 +52,7 @@
                         <h3>Ruta Norte</h3>
                         <p>Enlaces directos hacia las principales ciudades del norte y zonas mineras.</p>
                     </div>
-                    <iframe class="ruta-mapa" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d121095.9102366114!2d-70.37154913263441!3d-18.47245889277831!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x915aa98ad932c235%3A0x27f5886c04d8d71d!2sArica%2C%20Arica%20y%20Parinacota!5e0!3m2!1ses!2scl!4v1790387975684!5m2!1ses!2scl" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+                    <iframe class="ruta-mapa" title="Mapa de la ruta norte" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d121095.9102366114!2d-70.37154913263441!3d-18.47245889277831!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x915aa98ad932c235%3A0x27f5886c04d8d71d!2sArica%2C%20Arica%20y%20Parinacota!5e0!3m2!1ses!2scl!4v1790387975684!5m2!1ses!2scl" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
                 </article>
 
                 <article class="ruta">
@@ -52,7 +60,7 @@
                         <h3>Región Central</h3>
                         <p>Distribución intensiva y diaria en toda la zona metropolitana y alrededores.</p>
                     </div>
-                    <iframe class="ruta-mapa" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d425998.74422275595!2d-70.95947762830178!3d-33.472351669708836!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x9662c5410425af2f%3A0x8475d53c400f0931!2sSantiago%2C%20Regi%C3%B3n%20Metropolitana!5e0!3m2!1ses!2scl!4v1790388006638!5m2!1ses!2scl" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+                    <iframe class="ruta-mapa" title="Mapa de la región central" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d425998.74422275595!2d-70.95947762830178!3d-33.472351669708836!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x9662c5410425af2f%3A0x8475d53c400f0931!2sSantiago%2C%20Regi%C3%B3n%20Metropolitana!5e0!3m2!1ses!2scl!4v1790388006638!5m2!1ses!2scl" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
                 </article>
 
                 <article class="ruta">
@@ -60,18 +68,46 @@
                         <h3>Ruta Sur</h3>
                         <p>Conectividad con las regiones del sur para el traslado de productos agrícolas e industriales.</p>
                     </div>
-                    <iframe class="ruta-mapa" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d50668.27141810813!2d-72.39368916724537!3d-37.4662237483049!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x966bdd4669523657%3A0x8318f6229d680877!2zTG9zIEFuZ2VsZXMsIExvcyDDgW5nZWxlcywgQsOtbyBCw61v!5e0!3m2!1ses!2scl!4v1790388043722!5m2!1ses!2scl" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+                    <iframe class="ruta-mapa" title="Mapa de la ruta sur" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d50668.27141810813!2d-72.39368916724537!3d-37.4662237483049!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x966bdd4669523657%3A0x8318f6229d680877!2zTG9zIEFuZ2VsZXMsIExvcyDDgW5nZWxlcywgQsOtbyBCw61v!5e0!3m2!1ses!2scl!4v1790388043722!5m2!1ses!2scl" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
                 </article>
             </div>
         </section>
     </main>
 
     <footer class="pie-pagina">
-        <p>&copy; 2026 Transportes Santa Margarita. Todos los derechos reservados.</p>
-        <ul class="redes-sociales">
-            <li><a href="https://facebook.com" target="_blank">Facebook</a></li>
-            <li><a href="https://instagram.com" target="_blank">Instagram</a></li>
-        </ul>
+        <div class="pie-columnas">
+            <div class="pie-marca">
+                <img src="../assets/logo-amarillo.svg" alt="Logo de Transportes Santa Margarita">
+                <p>Comprometidos con la puntualidad y la seguridad en cada servicio desde 2002.</p>
+                <h3>Síguenos</h3>
+                <ul class="redes-sociales">
+                    <li><a href="https://facebook.com" target="_blank"><i class="bi bi-facebook"></i></a></li>
+                    <li><a href="https://instagram.com" target="_blank"><i class="bi bi-instagram"></i></a></li>
+                    <li><a href="https://tiktok.com" target="_blank"><i class="bi bi-tiktok"></i></a></li>
+                </ul>
+            </div>
+
+            <div class="pie-enlaces">
+                <h3>Enlaces Rápidos</h3>
+                <ul>
+                    <li><a href="../index.html">Inicio</a></li>
+                    <li><a href="cobertura.html">Cobertura y Rutas</a></li>
+                    <li><a href="nuestrahistoria.html">Nuestra Historia</a></li>
+                    <li><a href="nuestraflota.html">Nuestra Flota</a></li>
+                    <li><a href="contacto.html">Contacto</a></li>
+                </ul>
+            </div>
+
+            <div class="pie-datos">
+                <h3>Contacto Directo</h3>
+                <ul>
+                    <li><i class="bi bi-telephone"></i> +569 9229 7497</li>
+                    <li><i class="bi bi-envelope"></i> transportessantamargarita@gmail.com</li>
+                    <li><i class="bi bi-geo-alt"></i> Región Libertador General Bernardo O'Higgins</li>
+                </ul>
+            </div>
+        </div>
+        <p class="derechos">&copy; 2026 Transportes Santa Margarita. Todos los derechos reservados.</p>
     </footer>
 </body>
 </html>

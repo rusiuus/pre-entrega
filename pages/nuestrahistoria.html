@@ -7,58 +7,95 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
     <link rel="stylesheet" href="../css/styles.css">
 </head>
 <body>
     <header class="encabezado-principal">
-        <h1 class="titulo-sitio">Transportes Santa Margarita</h1>
+        <h1 class="titulo-sitio"><a href="../index.html"><img src="../assets/logo-blanco.svg" alt="Transportes Santa Margarita"></a></h1>
         <nav class="menu-navegacion">
             <ul>
                 <li><a href="../index.html">Inicio</a></li>
                 <li><a href="cobertura.html">Cobertura y Rutas</a></li>
                 <li><a href="nuestrahistoria.html" class="enlace-activo">Nuestra Historia</a></li>
                 <li><a href="nuestraflota.html">Nuestra Flota</a></li>
-                <li><a href="contacto.html">Contacto</a></li>
+                <li><a href="contacto.html" class="boton-contacto">Contacto</a></li>
             </ul>
         </nav>
     </header>
 
-    <main class="contenedor-principal">
-        <div class="fila-tarjetas">
-            <section class="tarjeta-logistica">
-                <h2>Nuestra Historia</h2>
-                <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Consectetur similique eos dolores voluptate! Eligendi harum sunt, explicabo a quos iste soluta nisi ea! Eaque vero aspernatur molestiae sapiente facere repudiandae?</p>
-            </section>
+    <section class="banner-principal banner-historia">
+        <h2 class="banner-titulo">Nuestra misión es ser el socio #1 en transporte</h2>
+        <a href="contacto.html" class="banner-boton">Cotiza con nosotros</a>
+    </section>
 
-            <section class="tarjeta-logistica">
-                <h2>Evolución y Trayectoria</h2>
-                <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Provident voluptatibus quae culpa ab blanditiis ut totam velit. Dolor quibusdam facere, rerum ipsam corrupti optio eaque voluptatum nulla corporis fugit officia.</p>
-            </section>
-        </div>
+    <main>
+        <section class="contenedor-principal historia">
+            <figure class="contenedor-foto">
+                <img src="../assets/camionhistoria.jpg" alt="Camión blanco detenido a un costado de la carretera al amanecer">
+            </figure>
 
-        <section class="tarjeta-logistica">
-            <h2>Valores que nos mueven</h2>
-            <ul class="lista-beneficios">
-                <li><strong>Responsabilidad</strong> Resguardo absoluto de cada mercancía.</li>
-                <li><strong>Honestidad</strong> En las cotizaciones y tiempos estimados de entrega.</li>
-                <li><strong>Seguridad</strong> Integral para nuestros trabajadores y la comunidad vial.</li>
-            </ul>
+            <div class="historia-texto">
+                <h2>Historia y <span class="texto-amarillo">Trayectoria</span></h2>
+                <p>Transportes Santa Margarita inició sus actividades en 2002, consolidándose a lo largo de más de dos décadas como un referente en el transporte de carga en la Región de O'Higgins.</p>
+                <p>Con una trayectoria marcada por la responsabilidad y el compromiso, la empresa ha acompañado a diversas compañías del rubro agrícola y alimenticio, garantizando puntualidad, seguridad y confianza en cada servicio.</p>
+                <p>Esta experiencia, sumada a un equipo competente y dedicado, ha permitido que la empresa crezca de manera sostenida y mantenga relaciones de largo plazo con sus clientes.</p>
+                <p class="dato-anios"><strong>+20</strong> Años de experiencia</p>
+            </div>
         </section>
 
-        <section class="tarjeta-logistica">
-            <figure class="contenedor-foto">
-                <img src="../assets/camionerornruta.jpg" alt="Un hombre con gafas de sol conduce un vehículo todoterreno por un paisaje desértico con colinas al fondo.">
-                <figcaption class="pie-foto">Nuestra pasión por las rutas comenzó hace décadas con un firme compromiso familiar.</figcaption>
-            </figure>
+        <section class="mision-vision">
+            <div class="contenedor-principal">
+                <h2 class="titulo-seccion">Misión y Visión</h2>
+                <div class="fila-tarjetas">
+                    <section class="tarjeta-logistica">
+                        <h3><i class="bi bi-bullseye"></i> Misión</h3>
+                        <p>Entregar soluciones de transporte confiables, puntuales y seguras a empresas y personas, cuidando cada carga como si fuera propia.</p>
+                    </section>
+
+                    <section class="tarjeta-logistica">
+                        <h3><i class="bi bi-eye"></i> Visión</h3>
+                        <p>Consolidarse como un referente regional en logística y transporte responsable.</p>
+                    </section>
+                </div>
+            </div>
         </section>
     </main>
 
     <footer class="pie-pagina">
-        <p>&copy; 2026 Transportes Santa Margarita. Todos los derechos reservados.</p>
-        <ul class="redes-sociales">
-            <li><a href="https://facebook.com" target="_blank">Facebook</a></li>
-            <li><a href="https://instagram.com" target="_blank">Instagram</a></li>
-        </ul>
+        <div class="pie-columnas">
+            <div class="pie-marca">
+                <img src="../assets/logo-amarillo.svg" alt="Logo de Transportes Santa Margarita">
+                <p>Comprometidos con la puntualidad y la seguridad en cada servicio desde 2002.</p>
+                <h3>Síguenos</h3>
+                <ul class="redes-sociales">
+                    <li><a href="https://facebook.com" target="_blank"><i class="bi bi-facebook"></i></a></li>
+                    <li><a href="https://instagram.com" target="_blank"><i class="bi bi-instagram"></i></a></li>
+                    <li><a href="https://tiktok.com" target="_blank"><i class="bi bi-tiktok"></i></a></li>
+                </ul>
+            </div>
+
+            <div class="pie-enlaces">
+                <h3>Enlaces Rápidos</h3>
+                <ul>
+                    <li><a href="../index.html">Inicio</a></li>
+                    <li><a href="cobertura.html">Cobertura y Rutas</a></li>
+                    <li><a href="nuestrahistoria.html">Nuestra Historia</a></li>
+                    <li><a href="nuestraflota.html">Nuestra Flota</a></li>
+                    <li><a href="contacto.html">Contacto</a></li>
+                </ul>
+            </div>
+
+            <div class="pie-datos">
+                <h3>Contacto Directo</h3>
+                <ul>
+                    <li><i class="bi bi-telephone"></i> +569 9229 7497</li>
+                    <li><i class="bi bi-envelope"></i> transportessantamargarita@gmail.com</li>
+                    <li><i class="bi bi-geo-alt"></i> Región Libertador General Bernardo O'Higgins</li>
+                </ul>
+            </div>
+        </div>
+        <p class="derechos">&copy; 2026 Transportes Santa Margarita. Todos los derechos reservados.</p>
     </footer>
 </body>
 </html>

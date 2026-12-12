@@ -7,65 +7,146 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="./css/styles.css">
 </head>
 <body>
     <header class="encabezado-principal">
-        <h1 class="titulo-sitio">Transportes Santa Margarita</h1>
+        <h1 class="titulo-sitio"><a href="index.html"><img src="./assets/logo-blanco.svg" alt="Transportes Santa Margarita"></a></h1>
         <nav class="menu-navegacion">
             <ul>
                 <li><a href="index.html" class="enlace-activo">Inicio</a></li>
                 <li><a href="./pages/cobertura.html">Cobertura y Rutas</a></li>
                 <li><a href="./pages/nuestrahistoria.html">Nuestra Historia</a></li>
                 <li><a href="./pages/nuestraflota.html">Nuestra Flota</a></li>
-                <li><a href="./pages/contacto.html">Contacto</a></li>
+                <li><a href="./pages/contacto.html" class="boton-contacto">Contacto</a></li>
             </ul>
         </nav>
     </header>
 
      <section class="banner-principal">
-        <h2 class="banner-titulo">Transporte de cargas seguro y puntual a lo largo de todo Chile</h2>
-        <p class="banner-texto">Conectamos tu negocio con cada región del país gracias a nuestra flota moderna y monitoreo las 24 horas.</p>
+        <h2 class="banner-titulo">Transporte seguro y puntual para tu carga</h2>
+        <p class="banner-texto">Con más de dos décadas de experiencia, en Transportes Santa Margarita ofrecemos un servicio integral de carga, mudanzas y embalaje. Nuestro compromiso es simple: puntualidad, seguridad y confianza en cada traslado.</p>
         <a href="./pages/contacto.html" class="banner-boton">Cotiza tu flete</a>
     </section>
 
-    <main class="contenedor-principal">
-        <div class="fila-tarjetas">
-            <section class="tarjeta-logistica">
-                <h2>Soluciones Logísticas y Transporte de Cargas</h2>
-                <p>Bienvenido a Transportes Santa Margarita. Nos dedicamos al traslado terrestre de mercancías con total seguridad, puntualidad y cobertura nacional para conectar tu negocio con sus objetivos.</p>
-            </section>
-
-            <section class="tarjeta-logistica">
-                <h2>Compromiso en Carretera</h2>
-                <p>Contamos con una flota moderna y un equipo de conductores certificados para garantizar que cada entrega llegue a su destino en perfectas condiciones y tiempos óptimos.</p>
-            </section>
-        </div>
-
-        <section class="tarjeta-logistica">
-            <h2>Beneficios de viajar con nosotros</h2>
-            <ul class="lista-beneficios">
-                <li><strong>Monitoreo las 24 horas</strong> Seguimiento satelital en tiempo real para todas nuestras unidades.</li>
-                <li><strong>Flota Diversificada</strong> Camiones adaptados para distintos tipos de volumen y tonelaje.</li>
-                <li><strong>Seguridad Garantizada</strong> Pólizas de seguro de carga activas para su total tranquilidad.</li>
+    <main>
+        <section class="franja-valores">
+            <ul class="lista-valores">
+                <li>
+                    <i class="bi bi-shield-check"></i>
+                    <p><strong>Seguridad</strong> Tu carga protegida en cada traslado</p>
+                </li>
+                <li>
+                    <i class="bi bi-hand-thumbs-up"></i>
+                    <p><strong>Confianza</strong> Un servicio transparente</p>
+                </li>
+                <li>
+                    <i class="bi bi-clock"></i>
+                    <p><strong>Puntualidad</strong> Cumplimos tus tiempos, sin demoras</p>
+                </li>
             </ul>
         </section>
 
-        <section class="tarjeta-logistica">
-            <h2>Nuestra Flota en Ruta</h2>
-            <figure class="contenedor-foto">
-                <img src="./assets/camionpaisaje.jpg" alt="Un camión de carga Volvo de color azul con remolque plateado, estacionado en una gran explanada pavimentada con un paisaje de colinas áridas y un cielo despejado al atardecer">
-                <figcaption class="pie-foto">Unidad moderna de Transportes Santa Margarita cumpliendo con una entrega interurbana.</figcaption>
-            </figure>
+        <section class="areas-servicio">
+            <div class="contenedor-principal">
+                <h2 class="titulo-seccion">Áreas de servicio</h2>
+                <p class="texto-seccion">Contamos con distintas áreas de servicio para responder a cada necesidad de traslado, siempre con eficiencia y compromiso.</p>
+
+                <div class="grilla-servicios">
+                    <article class="tarjeta-logistica servicio-carga">
+                        <i class="bi bi-truck"></i>
+                        <h3>Transporte de carga</h3>
+                        <p>Traslados seguros y eficientes por carretera, con cobertura regional.</p>
+                        <a href="./pages/cobertura.html" class="boton-amarillo">Ver más</a>
+                    </article>
+
+                    <article class="tarjeta-logistica servicio-mudanzas">
+                        <i class="bi bi-house"></i>
+                        <h3>Mudanzas</h3>
+                        <p>Mudanzas confiables y organizadas para un traslado sin complicaciones.</p>
+                        <a href="./pages/contacto.html" class="boton-amarillo">Ver más</a>
+                    </article>
+
+                    <article class="tarjeta-logistica servicio-embalaje">
+                        <i class="bi bi-box-seam"></i>
+                        <h3>Embalaje</h3>
+                        <p>Protección especializada para que su carga llegue en perfectas condiciones.</p>
+                        <a href="./pages/contacto.html" class="boton-amarillo">Ver más</a>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <div class="contenedor-principal">
+                <h2 class="titulo-seccion">Nuestra flota</h2>
+                <p class="texto-seccion">Contamos con una flota equipada para responder a distintas necesidades de transporte y logística.</p>
+
+                <div class="grilla-flota">
+                    <figure class="tarjeta-vehiculo">
+                        <img src="./assets/camion1.png" alt="Camión blanco con caja refrigerada">
+                        <figcaption class="pie-foto">Camión refrigerado</figcaption>
+                    </figure>
+                    <figure class="tarjeta-vehiculo">
+                        <img src="./assets/camion2.png" alt="Tractocamión blanco con semirremolque cerrado">
+                        <figcaption class="pie-foto">Tractocamión con semirremolque</figcaption>
+                    </figure>
+                    <figure class="tarjeta-vehiculo">
+                        <img src="./assets/camion3.png" alt="Grúa horquilla amarilla">
+                        <figcaption class="pie-foto">Grúa horquilla</figcaption>
+                    </figure>
+                    <figure class="tarjeta-vehiculo">
+                        <img src="./assets/camion4.png" alt="Tractocamión azul con sistema ampliroll">
+                        <figcaption class="pie-foto">Tractocamión ampliroll</figcaption>
+                    </figure>
+                    <figure class="tarjeta-vehiculo">
+                        <img src="./assets/camion5.png" alt="Semirremolque plano para carga pesada">
+                        <figcaption class="pie-foto">Semirremolque plano</figcaption>
+                    </figure>
+                    <figure class="tarjeta-vehiculo">
+                        <img src="./assets/camion6.png" alt="Camión blanco con plataforma plana">
+                        <figcaption class="pie-foto">Camión plano</figcaption>
+                    </figure>
+                </div>
+            </div>
         </section>
     </main>
 
     <footer class="pie-pagina">
-        <p>&copy; 2026 Transportes Santa Margarita. Todos los derechos reservados.</p>
-        <ul class="redes-sociales">
-            <li><a href="https://facebook.com" target="_blank">Facebook</a></li>
-            <li><a href="https://instagram.com" target="_blank">Instagram</a></li>
-        </ul>
+        <div class="pie-columnas">
+            <div class="pie-marca">
+                <img src="./assets/logo-amarillo.svg" alt="Logo de Transportes Santa Margarita">
+                <p>Comprometidos con la puntualidad y la seguridad en cada servicio desde 2002.</p>
+                <h3>Síguenos</h3>
+                <ul class="redes-sociales">
+                    <li><a href="https://facebook.com" target="_blank"><i class="bi bi-facebook"></i></a></li>
+                    <li><a href="https://instagram.com" target="_blank"><i class="bi bi-instagram"></i></a></li>
+                    <li><a href="https://tiktok.com" target="_blank"><i class="bi bi-tiktok"></i></a></li>
+                </ul>
+            </div>
+
+            <div class="pie-enlaces">
+                <h3>Enlaces Rápidos</h3>
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="./pages/cobertura.html">Cobertura y Rutas</a></li>
+                    <li><a href="./pages/nuestrahistoria.html">Nuestra Historia</a></li>
+                    <li><a href="./pages/nuestraflota.html">Nuestra Flota</a></li>
+                    <li><a href="./pages/contacto.html">Contacto</a></li>
+                </ul>
+            </div>
+
+            <div class="pie-datos">
+                <h3>Contacto Directo</h3>
+                <ul>
+                    <li><i class="bi bi-telephone"></i> +569 9229 7497</li>
+                    <li><i class="bi bi-envelope"></i> transportessantamargarita@gmail.com</li>
+                    <li><i class="bi bi-geo-alt"></i> Región Libertador General Bernardo O'Higgins</li>
+                </ul>
+            </div>
+        </div>
+        <p class="derechos">&copy; 2026 Transportes Santa Margarita. Todos los derechos reservados.</p>
     </footer>
 </body>
 </html>
