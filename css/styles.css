@@ -87,7 +87,7 @@ p {
 }
 
 .texto-amarillo {
-  color: #FEC506;
+  color: #8A6800;
 }
 
 /* CONTENEDOR PRINCIPAL */
@@ -485,7 +485,7 @@ p {
 /* BANNER PRINCIPAL */
 .banner-principal {
   min-height: 85vh;
-  background-image: linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.45)), url("../assets/camionruta.jpg");
+  background-image: linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.45)), url("../assets/camion-carretera-atardecer.jpg");
   background-size: cover;
   background-position: center;
   display: flex;
@@ -556,7 +556,7 @@ p {
 
 /* ÁREAS DE SERVICIO */
 .areas-servicio {
-  background-image: linear-gradient(rgba(0, 0, 0, 0.35), rgba(0, 0, 0, 0.35)), url("../assets/carreteradesierto.jpg");
+  background-image: linear-gradient(rgba(0, 0, 0, 0.35), rgba(0, 0, 0, 0.35)), url("../assets/carretera-desierto.jpg");
   background-size: cover;
   background-position: center;
 }
@@ -614,7 +614,7 @@ p {
 
 /* NUESTRA HISTORIA */
 .banner-historia {
-  background-image: linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.45)), url("../assets/camioncordillera.jpg");
+  background-image: linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.45)), url("../assets/camion-cordillera-bosque.jpg");
   background-size: cover;
   background-position: center;
   align-items: center;
@@ -718,7 +718,7 @@ p {
 
 /* COBERTURA */
 .banner-cobertura {
-  background-image: linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.55)), url("../assets/camionpaisaje.jpg");
+  background-image: linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.55)), url("../assets/camion-volvo-paisaje-atardecer.jpg");
   background-size: cover;
   background-position: center;
   min-height: 50vh;
